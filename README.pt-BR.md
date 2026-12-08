@@ -94,12 +94,12 @@ flowchart LR
 | [Projetista de Paletes com IA](https://github.com/jcesarmph-ui/Projetista-de-Paletes-IA) | IA aplicada | scikit-learn, Ollama, PyMuPDF, OCR | ![s](https://img.shields.io/badge/em_teste-orange?style=flat-square) |
 | [Calculadora de Endireitamento](https://github.com/jcesarmph-ui/Calculadora-de-Endireitamento) | Produção e Machine Learning | Python, PySide6, SQLite, pytest | ![s](https://img.shields.io/badge/em_uso_na_produção-brightgreen?style=flat-square) |
 | [Gerador de Orçamentos](https://github.com/jcesarmph-ui/Gerador-de-Orcamentos) | Vendas | Python, PySide6, SQLite, openpyxl | ![s](https://img.shields.io/badge/em_desenvolvimento-yellow?style=flat-square) |
-| [Conserta Fácil](https://github.com/jcesarmph-ui/conserta-facil) | Atendimento e IA | Node.js, WhatsApp Cloud API, OpenAI API | ![Em desenvolvimento](https://img.shields.io/badge/em_desenvolvimento-yellow?style=flat-square) |
-| [Data Analytics](https://github.com/jcesarmph-ui/DataAnalytics) | Engenharia de Dados | Kafka, Airflow, MongoDB, Spark, Power BI | ![Concluído](https://img.shields.io/badge/versão_inicial_concluída-blue?style=flat-square) |
-| [SmartPredict](https://github.com/jcesarmph-ui/SmartPredict) | Machine Learning | Scikit-learn, SHAP, Pandas | ![Concluído](https://img.shields.io/badge/concluído-blue?style=flat-square) |
-| [Smart City Data Platform](https://github.com/jcesarmph-ui/SmartCityDataPlatform) | Dados urbanos e IoT | MQTT, DuckDB, Parquet, FastAPI | ![Em desenvolvimento](https://img.shields.io/badge/em_desenvolvimento-yellow?style=flat-square) |
-| [Profits](https://github.com/jcesarmph-ui/Profits) | Finanças pessoais | Python, PySide6, Qt Charts, SQLite | ![Em desenvolvimento](https://img.shields.io/badge/em_desenvolvimento-yellow?style=flat-square) |
-| [Plataforma Web de Análise Sensorial](https://github.com/jcesarmph-ui/PlataformaWeb-AnaliseSensorial) | Aplicação web (TCC) | JavaScript, Supabase, PostgreSQL | ![TCC nota máxima](https://img.shields.io/badge/TCC-nota_máxima-brightgreen?style=flat-square) |
+| [Conserta Fácil](https://github.com/jcesarmph-ui/Chatbot-de-Atendimento-WhatsApp) | Atendimento e IA | Node.js, WhatsApp Cloud API, OpenAI API | ![Em desenvolvimento](https://img.shields.io/badge/em_desenvolvimento-yellow?style=flat-square) |
+| [Data Analytics](https://github.com/jcesarmph-ui/Pipeline-de-Dados-de-Avaliacoes) | Engenharia de Dados | Kafka, Airflow, MongoDB, Spark, Power BI | ![Concluído](https://img.shields.io/badge/versão_inicial_concluída-blue?style=flat-square) |
+| [SmartPredict](https://github.com/jcesarmph-ui/Manutencao-Preditiva-ML) | Machine Learning | Scikit-learn, SHAP, Pandas | ![Concluído](https://img.shields.io/badge/concluído-blue?style=flat-square) |
+| [Smart City Data Platform](https://github.com/jcesarmph-ui/Plataforma-de-Dados-Urbanos) | Dados urbanos e IoT | MQTT, DuckDB, Parquet, FastAPI | ![Em desenvolvimento](https://img.shields.io/badge/em_desenvolvimento-yellow?style=flat-square) |
+| [Profits](https://github.com/jcesarmph-ui/Gestor-de-Investimentos) | Finanças pessoais | Python, PySide6, Qt Charts, SQLite | ![Em desenvolvimento](https://img.shields.io/badge/em_desenvolvimento-yellow?style=flat-square) |
+| [Plataforma Web de Análise Sensorial](https://github.com/jcesarmph-ui/Analise-Sensorial-Web) | Aplicação web (TCC) | JavaScript, Supabase, PostgreSQL | ![TCC nota máxima](https://img.shields.io/badge/TCC-nota_máxima-brightgreen?style=flat-square) |
 
 <details open>
 <summary><b>🏭 Sistemas em uso na indústria</b></summary>
@@ -187,7 +187,7 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💬 <a href="https://github.com/jcesarmph-ui/conserta-facil">Conserta Fácil</a></h3>
+      <h3>💬 <a href="https://github.com/jcesarmph-ui/Chatbot-de-Atendimento-WhatsApp">Conserta Fácil</a></h3>
       Chatbot de atendimento no <b>WhatsApp</b> para uma assistência técnica fictícia: orçamento, consulta de
       reparo por protocolo, agendamento e encaminhamento para a equipe. A IA interpreta mensagens em texto
       livre com <b>saída estruturada em JSON Schema</b>, e o webhook valida cada evento com HMAC SHA-256.
@@ -198,7 +198,7 @@ flowchart LR
       <img src="https://img.shields.io/badge/Webhooks-555555?style=flat-square" alt="Webhooks"/>
     </td>
     <td width="50%" valign="top">
-      <h3>💰 <a href="https://github.com/jcesarmph-ui/Profits">Profits</a></h3>
+      <h3>💰 <a href="https://github.com/jcesarmph-ui/Gestor-de-Investimentos">Profits</a></h3>
       Aplicativo desktop de <b>gestão de carteira de investimentos</b> que substitui uma planilha: patrimônio por
       classe de ativo, alocação atual e desejada, fechamento mensal com conferências e cotações do dólar e do
       Bitcoin consultadas automaticamente por API.
@@ -233,7 +233,7 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/jcesarmph-ui/DataAnalytics">Data Analytics</a></h3>
+      <h3>📈 <a href="https://github.com/jcesarmph-ui/Pipeline-de-Dados-de-Avaliacoes">Data Analytics</a></h3>
       Pipeline de avaliações de produtos com <b>mensageria, classificação de sentimentos, armazenamento NoSQL,
       orquestração e BI</b>: Kafka transmite os dados, o MongoDB armazena, o Airflow agenda o ETL e o Power BI
       apresenta os indicadores.
@@ -246,7 +246,7 @@ flowchart LR
       <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ <a href="https://github.com/jcesarmph-ui/SmartPredict">SmartPredict</a></h3>
+      <h3>⚙️ <a href="https://github.com/jcesarmph-ui/Manutencao-Preditiva-ML">SmartPredict</a></h3>
       <b>Manutenção preditiva industrial</b> com o dataset AI4I 2020 (10.000 registros): ETL, análise
       exploratória, Random Forest, otimização com RandomizedSearchCV, testes de estresse e interpretabilidade
       com <b>SHAP</b>.
@@ -259,7 +259,7 @@ flowchart LR
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🏙️ <a href="https://github.com/jcesarmph-ui/SmartCityDataPlatform">Smart City Data Platform</a></h3>
+      <h3>🏙️ <a href="https://github.com/jcesarmph-ui/Plataforma-de-Dados-Urbanos">Smart City Data Platform</a></h3>
       Plataforma de <b>dados urbanos</b> com sensores simulados de clima, qualidade do ar e mobilidade: publicação
       via MQTT, validação das leituras, cópia analítica em Parquet, consultas com DuckDB, API FastAPI e
       dashboard web local, sem necessidade de hardware físico.
@@ -281,7 +281,7 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🍽️ <a href="https://github.com/jcesarmph-ui/PlataformaWeb-AnaliseSensorial">Plataforma Web de Análise Sensorial</a></h3>
+      <h3>🍽️ <a href="https://github.com/jcesarmph-ui/Analise-Sensorial-Web">Plataforma Web de Análise Sensorial</a></h3>
       Trabalho de Conclusão de Curso, <b>avaliado com nota máxima</b>, sobre uma plataforma web que <b>automatiza a
       análise sensorial de alimentos</b>, validada com 26 voluntários, com redução de 45,65% no tempo de execução no cenário comparativo do estudo.
       <br/><br/>
@@ -291,7 +291,7 @@ flowchart LR
       <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
     </td>
     <td width="50%" valign="top">
-      <h3>✍️ <a href="https://github.com/jcesarmph-ui/Textos-Publicados">Artigos de Tecnologia</a></h3>
+      <h3>✍️ <a href="https://github.com/jcesarmph-ui/Artigos-de-Tecnologia">Artigos de Tecnologia</a></h3>
       Artigos técnicos sobre <b>Inteligência Artificial, Internet das Coisas e cidades inteligentes</b>,
       publicados no blog Crescendo Juntos da Faculdade Engenheiro Salvador Arena.
       <br/><br/>

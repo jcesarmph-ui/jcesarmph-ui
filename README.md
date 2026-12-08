@@ -94,12 +94,12 @@ flowchart LR
 | [AI Pallet Designer](https://github.com/jcesarmph-ui/Projetista-de-Paletes-IA) | Applied AI | scikit-learn, Ollama, PyMuPDF, OCR | ![s](https://img.shields.io/badge/in_testing-orange?style=flat-square) |
 | [Straightening Calculator](https://github.com/jcesarmph-ui/Calculadora-de-Endireitamento) | Production and Machine Learning | Python, PySide6, SQLite, pytest | ![s](https://img.shields.io/badge/in_use_on_the_shop_floor-brightgreen?style=flat-square) |
 | [Quote Generator](https://github.com/jcesarmph-ui/Gerador-de-Orcamentos) | Sales | Python, PySide6, SQLite, openpyxl | ![s](https://img.shields.io/badge/in_development-yellow?style=flat-square) |
-| [EasyFix](https://github.com/jcesarmph-ui/conserta-facil) | Customer service and AI | Node.js, WhatsApp Cloud API, OpenAI API | ![In development](https://img.shields.io/badge/in_development-yellow?style=flat-square) |
-| [Data Analytics](https://github.com/jcesarmph-ui/DataAnalytics) | Data Engineering | Kafka, Airflow, MongoDB, Spark, Power BI | ![Completed](https://img.shields.io/badge/initial_version_completed-blue?style=flat-square) |
-| [SmartPredict](https://github.com/jcesarmph-ui/SmartPredict) | Machine Learning | Scikit-learn, SHAP, Pandas | ![Completed](https://img.shields.io/badge/completed-blue?style=flat-square) |
-| [Smart City Data Platform](https://github.com/jcesarmph-ui/SmartCityDataPlatform) | Urban data and IoT | MQTT, DuckDB, Parquet, FastAPI | ![In development](https://img.shields.io/badge/in_development-yellow?style=flat-square) |
-| [Profits](https://github.com/jcesarmph-ui/Profits) | Personal finance | Python, PySide6, Qt Charts, SQLite | ![In development](https://img.shields.io/badge/in_development-yellow?style=flat-square) |
-| [Sensory Analysis Web Platform](https://github.com/jcesarmph-ui/PlataformaWeb-AnaliseSensorial) | Web application (thesis) | JavaScript, Supabase, PostgreSQL | ![Thesis top grade](https://img.shields.io/badge/thesis-top_grade-brightgreen?style=flat-square) |
+| [EasyFix](https://github.com/jcesarmph-ui/Chatbot-de-Atendimento-WhatsApp) | Customer service and AI | Node.js, WhatsApp Cloud API, OpenAI API | ![In development](https://img.shields.io/badge/in_development-yellow?style=flat-square) |
+| [Data Analytics](https://github.com/jcesarmph-ui/Pipeline-de-Dados-de-Avaliacoes) | Data Engineering | Kafka, Airflow, MongoDB, Spark, Power BI | ![Completed](https://img.shields.io/badge/initial_version_completed-blue?style=flat-square) |
+| [SmartPredict](https://github.com/jcesarmph-ui/Manutencao-Preditiva-ML) | Machine Learning | Scikit-learn, SHAP, Pandas | ![Completed](https://img.shields.io/badge/completed-blue?style=flat-square) |
+| [Smart City Data Platform](https://github.com/jcesarmph-ui/Plataforma-de-Dados-Urbanos) | Urban data and IoT | MQTT, DuckDB, Parquet, FastAPI | ![In development](https://img.shields.io/badge/in_development-yellow?style=flat-square) |
+| [Profits](https://github.com/jcesarmph-ui/Gestor-de-Investimentos) | Personal finance | Python, PySide6, Qt Charts, SQLite | ![In development](https://img.shields.io/badge/in_development-yellow?style=flat-square) |
+| [Sensory Analysis Web Platform](https://github.com/jcesarmph-ui/Analise-Sensorial-Web) | Web application (thesis) | JavaScript, Supabase, PostgreSQL | ![Thesis top grade](https://img.shields.io/badge/thesis-top_grade-brightgreen?style=flat-square) |
 
 <details open>
 <summary><b>🏭 Systems in industrial use</b></summary>
@@ -187,7 +187,7 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💬 <a href="https://github.com/jcesarmph-ui/conserta-facil">EasyFix</a></h3>
+      <h3>💬 <a href="https://github.com/jcesarmph-ui/Chatbot-de-Atendimento-WhatsApp">EasyFix</a></h3>
       <b>WhatsApp</b> customer service chatbot for a fictitious phone repair shop: quotes, repair tracking by
       protocol number, scheduling and handoff to the team. The AI interprets free-text messages with
       <b>structured output in JSON Schema</b>, and the webhook validates every event with HMAC SHA-256.
@@ -198,7 +198,7 @@ flowchart LR
       <img src="https://img.shields.io/badge/Webhooks-555555?style=flat-square" alt="Webhooks"/>
     </td>
     <td width="50%" valign="top">
-      <h3>💰 <a href="https://github.com/jcesarmph-ui/Profits">Profits</a></h3>
+      <h3>💰 <a href="https://github.com/jcesarmph-ui/Gestor-de-Investimentos">Profits</a></h3>
       Desktop application for <b>investment portfolio management</b> that replaces a spreadsheet: net worth by
       asset class, current versus target allocation, monthly closing with validation checks, and dollar and
       Bitcoin quotes fetched automatically from an API.
@@ -233,7 +233,7 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📈 <a href="https://github.com/jcesarmph-ui/DataAnalytics">Data Analytics</a></h3>
+      <h3>📈 <a href="https://github.com/jcesarmph-ui/Pipeline-de-Dados-de-Avaliacoes">Data Analytics</a></h3>
       Product review pipeline with <b>messaging, sentiment classification, NoSQL storage, orchestration and
       BI</b>: Kafka streams the data, MongoDB stores it, Airflow schedules the ETL and Power BI presents the
       indicators.
@@ -246,7 +246,7 @@ flowchart LR
       <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ <a href="https://github.com/jcesarmph-ui/SmartPredict">SmartPredict</a></h3>
+      <h3>⚙️ <a href="https://github.com/jcesarmph-ui/Manutencao-Preditiva-ML">SmartPredict</a></h3>
       <b>Industrial predictive maintenance</b> with the AI4I 2020 dataset (10,000 records): ETL, exploratory
       analysis, Random Forest, optimization with RandomizedSearchCV, stress tests and interpretability with
       <b>SHAP</b>.
@@ -259,7 +259,7 @@ flowchart LR
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🏙️ <a href="https://github.com/jcesarmph-ui/SmartCityDataPlatform">Smart City Data Platform</a></h3>
+      <h3>🏙️ <a href="https://github.com/jcesarmph-ui/Plataforma-de-Dados-Urbanos">Smart City Data Platform</a></h3>
       <b>Urban data</b> platform with simulated weather, air quality and mobility sensors: publishing via MQTT,
       reading validation, an analytical copy in Parquet, queries with DuckDB, a FastAPI API and a local web
       dashboard, with no physical hardware required.
@@ -281,7 +281,7 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🍽️ <a href="https://github.com/jcesarmph-ui/PlataformaWeb-AnaliseSensorial">Sensory Analysis Web Platform</a></h3>
+      <h3>🍽️ <a href="https://github.com/jcesarmph-ui/Analise-Sensorial-Web">Sensory Analysis Web Platform</a></h3>
       Undergraduate thesis, <b>awarded the top grade</b>, on a web platform that <b>automates sensory analysis
       of food</b>, validated with 26 volunteers, with a 45.65% reduction in execution time in the study's
       comparative scenario.
@@ -292,7 +292,7 @@ flowchart LR
       <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
     </td>
     <td width="50%" valign="top">
-      <h3>✍️ <a href="https://github.com/jcesarmph-ui/Textos-Publicados">Technology Articles</a></h3>
+      <h3>✍️ <a href="https://github.com/jcesarmph-ui/Artigos-de-Tecnologia">Technology Articles</a></h3>
       Technical articles on <b>Artificial Intelligence, the Internet of Things and smart cities</b>, published
       on the Crescendo Juntos blog of Faculdade Engenheiro Salvador Arena (in Portuguese).
       <br/><br/>
