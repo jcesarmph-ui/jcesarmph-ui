@@ -52,8 +52,8 @@
 
 | Indicator | Value | Context |
 |---|---|---|
-| Published software projects | **9** | Data, Machine Learning, applied AI, automation, and desktop and web applications |
-| Systems in use at the company | **2** | Calibration Management (v1.4.1) and Flat Steel Classification (v1.0.0) |
+| Published software projects | **13** | Data, Machine Learning, applied AI, automation, and desktop and web applications |
+| Systems in use at the company | **3** | Calibration Management (v1.4.1), Flat Steel Classification (v1.0.0) and Straightening Calculator (v0.9.1) |
 | Automated tests | **410** | pytest suite of the Calibration Management System |
 | Main languages | **3** | Python, JavaScript (Node.js) and SQL |
 | Published articles | **3** | AI, IoT and ethics, on the Crescendo Juntos blog (FESA) |
@@ -87,9 +87,13 @@ flowchart LR
 
 | Project | Area | Main technologies | Status |
 |---|---|---|---|
-| [Calibration Management System](https://github.com/jcesarmph-ui/SistemaCalibracao) | Industrial quality | Python, PySide6, SQLite, pytest | ![In use](https://img.shields.io/badge/in_use_at_the_company-brightgreen?style=flat-square) |
-| [Flat Steel Classification](https://github.com/jcesarmph-ui/SistemaDeClassificacao) | Industrial quality | Python, PySide6, scikit-learn, Pydantic | ![In use](https://img.shields.io/badge/in_use_at_the_company-brightgreen?style=flat-square) |
-| [AI Certificate Reader](https://github.com/jcesarmph-ui/LeitorCertificadosIA) | Applied AI and metrology | scikit-learn, OCR, PySide6 | ![In use](https://img.shields.io/badge/in_use_in_the_calibration_system-brightgreen?style=flat-square) |
+| [Calibration Management System](https://github.com/jcesarmph-ui/Gestao-de-Calibracao) | Industrial quality | Python, PySide6, SQLite, pytest | ![In use](https://img.shields.io/badge/in_use_at_the_company-brightgreen?style=flat-square) |
+| [Flat Steel Classification](https://github.com/jcesarmph-ui/Classificador-de-Acos) | Industrial quality | Python, PySide6, scikit-learn, Pydantic | ![In use](https://img.shields.io/badge/in_use_at_the_company-brightgreen?style=flat-square) |
+| [AI Certificate Reader](https://github.com/jcesarmph-ui/Leitor-de-Certificados-IA) | Applied AI and metrology | scikit-learn, OCR, PySide6 | ![In use](https://img.shields.io/badge/in_use_in_the_calibration_system-brightgreen?style=flat-square) |
+| [Non-Conformance Management](https://github.com/jcesarmph-ui/Gestao-de-Nao-Conformidades) | Industrial quality | Python, PySide6/QML, SQLite, Power BI | ![s](https://img.shields.io/badge/version_1.0.0-brightgreen?style=flat-square) |
+| [AI Pallet Designer](https://github.com/jcesarmph-ui/Projetista-de-Paletes-IA) | Applied AI | scikit-learn, Ollama, PyMuPDF, OCR | ![s](https://img.shields.io/badge/in_testing-orange?style=flat-square) |
+| [Straightening Calculator](https://github.com/jcesarmph-ui/Calculadora-de-Endireitamento) | Production and Machine Learning | Python, PySide6, SQLite, pytest | ![s](https://img.shields.io/badge/in_use_on_the_shop_floor-brightgreen?style=flat-square) |
+| [Quote Generator](https://github.com/jcesarmph-ui/Gerador-de-Orcamentos) | Sales | Python, PySide6, SQLite, openpyxl | ![s](https://img.shields.io/badge/in_development-yellow?style=flat-square) |
 | [EasyFix](https://github.com/jcesarmph-ui/conserta-facil) | Customer service and AI | Node.js, WhatsApp Cloud API, OpenAI API | ![In development](https://img.shields.io/badge/in_development-yellow?style=flat-square) |
 | [Data Analytics](https://github.com/jcesarmph-ui/DataAnalytics) | Data Engineering | Kafka, Airflow, MongoDB, Spark, Power BI | ![Completed](https://img.shields.io/badge/initial_version_completed-blue?style=flat-square) |
 | [SmartPredict](https://github.com/jcesarmph-ui/SmartPredict) | Machine Learning | Scikit-learn, SHAP, Pandas | ![Completed](https://img.shields.io/badge/completed-blue?style=flat-square) |
@@ -103,7 +107,7 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📏 <a href="https://github.com/jcesarmph-ui/SistemaCalibracao">Calibration Management System</a></h3>
+      <h3>📏 <a href="https://github.com/jcesarmph-ui/Gestao-de-Calibracao">Calibration Management System</a></h3>
       Desktop application that replaced a calibration schedule spreadsheet: registry of instruments and plans,
       <b>automatic evaluation based on measurement uncertainty</b>, monthly schedule, PDF certificates, KPI
       dashboard and automatic monthly reports, with simultaneous use from a shared network folder.
@@ -115,7 +119,7 @@ flowchart LR
       <img src="https://img.shields.io/badge/PyInstaller-.exe-4B8BBE?style=flat-square&logo=python&logoColor=white" alt="PyInstaller"/>
     </td>
     <td width="50%" valign="top">
-      <h3>🔩 <a href="https://github.com/jcesarmph-ui/SistemaDeClassificacao">Flat Steel Classification</a></h3>
+      <h3>🔩 <a href="https://github.com/jcesarmph-ui/Classificador-de-Acos">Flat Steel Classification</a></h3>
       Desktop application that <b>classifies flat steel</b> (cold-rolled, hot-rolled and galvanized) from its
       mechanical and chemical properties, with a rules engine based on Brazilian ABNT standards, a shared history
       and <b>Machine Learning</b> warnings learned from that history.
@@ -125,6 +129,53 @@ flowchart LR
       <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
       <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"/>
       <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
+    </td>
+  </tr>
+</table>
+</details>
+
+<details open>
+<summary><b>🏗️ Industrial engineering applications</b></summary>
+<br/>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📋 <a href="https://github.com/jcesarmph-ui/Gestao-de-Nao-Conformidades">Non-Conformance Management</a></h3>
+      <b>Replaces paper control of non-conformances</b>: automatic numbering, digitized paper, linked returns, <b>8D corrective action</b> with a drawn fishbone and 5 Whys, Pareto indicators and Power BI export, with simultaneous use on a network folder.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6"/>
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🪵 <a href="https://github.com/jcesarmph-ui/Projetista-de-Paletes-IA">AI Pallet Designer</a></h3>
+      <b>Neural network</b> trained on hundreds of real drawings that proposes the pallet, learns from each correction, talks to a <b>local language model</b> and delivers the A3 sheet ready for the carpentry shop, with 3D view.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6"/>
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+      <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧮 <a href="https://github.com/jcesarmph-ui/Calculadora-de-Endireitamento">Straightening Calculator</a></h3>
+      Records roller-adjustment attempts on the sheet straightening lines and <b>learns from them</b>: with every approved sheet, it suggests the right setting for the next similar material on the same machine. Used on the production floor, on a tablet.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6"/>
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+      <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧾 <a href="https://github.com/jcesarmph-ui/Gerador-de-Orcamentos">Quote Generator</a></h3>
+      Builds each customer's quote from the surplus stock: finds the lot, <b>calculates the price from the customer's margin</b>, warns when the negotiation exceeds the limit and generates the PDF cover.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6"/>
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+      <img src="https://img.shields.io/badge/openpyxl-217346?style=flat-square" alt="openpyxl"/>
     </td>
   </tr>
 </table>
@@ -160,7 +211,7 @@ flowchart LR
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🧾 <a href="https://github.com/jcesarmph-ui/LeitorCertificadosIA">AI Certificate Reader</a></h3>
+      <h3>🧾 <a href="https://github.com/jcesarmph-ui/Leitor-de-Certificados-IA">AI Certificate Reader</a></h3>
       <b>Machine learning</b> model that reads calibration certificates in PDF, digital or scanned (local
       <b>OCR</b>), finds the certificate number, date, reference standards and measured points, and checks
       <b>error ± U</b> against the plan's tolerance. Trained on fictitious certificates and improved with real

@@ -52,8 +52,8 @@
 
 | Indicador | Valor | Contexto |
 |---|---|---|
-| Projetos de software publicados | **9** | Dados, Machine Learning, IA aplicada, automação e aplicações desktop e web |
-| Sistemas em uso na empresa | **2** | Gestão de Calibração (v1.4.1) e Classificação de Aços Planos (v1.0.0) |
+| Projetos de software publicados | **13** | Dados, Machine Learning, IA aplicada, automação e aplicações desktop e web |
+| Sistemas em uso na empresa | **3** | Gestão de Calibração (v1.4.1), Classificação de Aços Planos (v1.0.0) e Calculadora de Endireitamento (v0.9.1) |
 | Testes automatizados | **410** | Suíte pytest do Sistema de Gestão de Calibração |
 | Linguagens principais | **3** | Python, JavaScript (Node.js) e SQL |
 | Artigos publicados | **3** | IA, IoT e ética, no blog Crescendo Juntos (FESA) |
@@ -87,9 +87,13 @@ flowchart LR
 
 | Projeto | Área | Tecnologias principais | Status |
 |---|---|---|---|
-| [Sistema de Gestão de Calibração](https://github.com/jcesarmph-ui/SistemaCalibracao) | Qualidade industrial | Python, PySide6, SQLite, pytest | ![Em uso](https://img.shields.io/badge/em_uso_na_empresa-brightgreen?style=flat-square) |
-| [Classificação de Aços Planos](https://github.com/jcesarmph-ui/SistemaDeClassificacao) | Qualidade industrial | Python, PySide6, scikit-learn, Pydantic | ![Em uso](https://img.shields.io/badge/em_uso_na_empresa-brightgreen?style=flat-square) |
-| [Leitor de Certificados com IA](https://github.com/jcesarmph-ui/LeitorCertificadosIA) | IA aplicada e metrologia | scikit-learn, OCR, PySide6 | ![Em uso](https://img.shields.io/badge/em_uso_no_sistema_de_calibração-brightgreen?style=flat-square) |
+| [Sistema de Gestão de Calibração](https://github.com/jcesarmph-ui/Gestao-de-Calibracao) | Qualidade industrial | Python, PySide6, SQLite, pytest | ![Em uso](https://img.shields.io/badge/em_uso_na_empresa-brightgreen?style=flat-square) |
+| [Classificação de Aços Planos](https://github.com/jcesarmph-ui/Classificador-de-Acos) | Qualidade industrial | Python, PySide6, scikit-learn, Pydantic | ![Em uso](https://img.shields.io/badge/em_uso_na_empresa-brightgreen?style=flat-square) |
+| [Leitor de Certificados com IA](https://github.com/jcesarmph-ui/Leitor-de-Certificados-IA) | IA aplicada e metrologia | scikit-learn, OCR, PySide6 | ![Em uso](https://img.shields.io/badge/em_uso_no_sistema_de_calibração-brightgreen?style=flat-square) |
+| [Gestão de Não Conformidades](https://github.com/jcesarmph-ui/Gestao-de-Nao-Conformidades) | Qualidade industrial | Python, PySide6/QML, SQLite, Power BI | ![s](https://img.shields.io/badge/versão_1.0.0-brightgreen?style=flat-square) |
+| [Projetista de Paletes com IA](https://github.com/jcesarmph-ui/Projetista-de-Paletes-IA) | IA aplicada | scikit-learn, Ollama, PyMuPDF, OCR | ![s](https://img.shields.io/badge/em_teste-orange?style=flat-square) |
+| [Calculadora de Endireitamento](https://github.com/jcesarmph-ui/Calculadora-de-Endireitamento) | Produção e Machine Learning | Python, PySide6, SQLite, pytest | ![s](https://img.shields.io/badge/em_uso_na_produção-brightgreen?style=flat-square) |
+| [Gerador de Orçamentos](https://github.com/jcesarmph-ui/Gerador-de-Orcamentos) | Vendas | Python, PySide6, SQLite, openpyxl | ![s](https://img.shields.io/badge/em_desenvolvimento-yellow?style=flat-square) |
 | [Conserta Fácil](https://github.com/jcesarmph-ui/conserta-facil) | Atendimento e IA | Node.js, WhatsApp Cloud API, OpenAI API | ![Em desenvolvimento](https://img.shields.io/badge/em_desenvolvimento-yellow?style=flat-square) |
 | [Data Analytics](https://github.com/jcesarmph-ui/DataAnalytics) | Engenharia de Dados | Kafka, Airflow, MongoDB, Spark, Power BI | ![Concluído](https://img.shields.io/badge/versão_inicial_concluída-blue?style=flat-square) |
 | [SmartPredict](https://github.com/jcesarmph-ui/SmartPredict) | Machine Learning | Scikit-learn, SHAP, Pandas | ![Concluído](https://img.shields.io/badge/concluído-blue?style=flat-square) |
@@ -103,7 +107,7 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📏 <a href="https://github.com/jcesarmph-ui/SistemaCalibracao">Sistema de Gestão de Calibração</a></h3>
+      <h3>📏 <a href="https://github.com/jcesarmph-ui/Gestao-de-Calibracao">Sistema de Gestão de Calibração</a></h3>
       Aplicativo desktop que substituiu uma planilha de cronograma de calibração: cadastro de instrumentos e
       planos, <b>avaliação automática pela incerteza de medição</b>, cronograma mensal, certificados em PDF,
       painel de indicadores e relatórios mensais automáticos, com uso simultâneo em pasta de rede.
@@ -115,7 +119,7 @@ flowchart LR
       <img src="https://img.shields.io/badge/PyInstaller-.exe-4B8BBE?style=flat-square&logo=python&logoColor=white" alt="PyInstaller"/>
     </td>
     <td width="50%" valign="top">
-      <h3>🔩 <a href="https://github.com/jcesarmph-ui/SistemaDeClassificacao">Classificação de Aços Planos</a></h3>
+      <h3>🔩 <a href="https://github.com/jcesarmph-ui/Classificador-de-Acos">Classificação de Aços Planos</a></h3>
       Aplicação desktop que <b>classifica aços planos</b> (laminados a frio, a quente e zincados) a partir das
       propriedades mecânicas e químicas, com motor de regras baseado nas normas ABNT, histórico compartilhado
       e avisos de <b>Machine Learning</b> aprendidos com o próprio histórico.
@@ -125,6 +129,53 @@ flowchart LR
       <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
       <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic"/>
       <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
+    </td>
+  </tr>
+</table>
+</details>
+
+<details open>
+<summary><b>🏗️ Aplicações de engenharia industrial</b></summary>
+<br/>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📋 <a href="https://github.com/jcesarmph-ui/Gestao-de-Nao-Conformidades">Gestão de Não Conformidades</a></h3>
+      <b>Substitui o controle em papel das não conformidades</b>: numeração automática, papel digitalizado, devolução ligada, <b>ação corretiva 8D</b> com espinha de peixe desenhada e 5 Porquês, indicadores com Pareto e exportação para o Power BI, com uso simultâneo numa pasta de rede.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6"/>
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🪵 <a href="https://github.com/jcesarmph-ui/Projetista-de-Paletes-IA">Projetista de Paletes com IA</a></h3>
+      <b>Rede neural</b> treinada com centenas de desenhos reais que propõe o palete, aprende com cada correção, conversa com uma <b>IA de linguagem local</b> e entrega a folha A3 pronta para a marcenaria, com vista 3D.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6"/>
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+      <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧮 <a href="https://github.com/jcesarmph-ui/Calculadora-de-Endireitamento">Calculadora de Endireitamento</a></h3>
+      Registra as tentativas de ajuste dos rolos das linhas de endireitamento de chapas e <b>aprende com elas</b>: a cada chapa aprovada, sugere o ajuste certo para o próximo material parecido, na mesma máquina. Em uso na produção, em tablet.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6"/>
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+      <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧾 <a href="https://github.com/jcesarmph-ui/Gerador-de-Orcamentos">Gerador de Orçamentos</a></h3>
+      Monta o orçamento de cada cliente a partir do estoque de sobras: acha o lote, <b>calcula o preço pela margem do cliente</b>, avisa quando a negociação passa do limite e gera a capa em PDF.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PySide6"/>
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
+      <img src="https://img.shields.io/badge/openpyxl-217346?style=flat-square" alt="openpyxl"/>
     </td>
   </tr>
 </table>
@@ -160,7 +211,7 @@ flowchart LR
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🧾 <a href="https://github.com/jcesarmph-ui/LeitorCertificadosIA">Leitor de Certificados com IA</a></h3>
+      <h3>🧾 <a href="https://github.com/jcesarmph-ui/Leitor-de-Certificados-IA">Leitor de Certificados com IA</a></h3>
       Modelo de <b>machine learning</b> que lê certificados de calibração em PDF, digitais ou escaneados
       (<b>OCR</b> local), encontra número do certificado, data, padrões e pontos medidos e confere o
       <b>erro ± U</b> com a tolerância do plano. Treinado com certificados fictícios e melhorado com correções
