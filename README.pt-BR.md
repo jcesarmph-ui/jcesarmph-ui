@@ -8,7 +8,12 @@
 
 ---
 
-# Engenharia de Controle e Automação | Ciência de Dados e Inteligência Artificial
+<img width="100%" src="docs/img/pj_pt_hero.svg" alt="Controle e Automação"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=820&lines=13+projetos+publicados%3B3+sistemas+em+uso+real+numa+empresa%3B410+testes+autom%C3%A1ticos+num+deles%3BPython+%C2%B7+JavaScript+%C2%B7+SQL" alt=""/>
+</p>
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jcmp7/">
@@ -48,7 +53,17 @@
 
 ---
 
+<img width="100%" src="docs/img/pj_pt_sec_1.svg" alt=""/>
+
 ## 📊 Em números
+
+<table>
+<tr><td width="25%"><img src="docs/img/pj_pt_card_1.svg" alt="13 Projetos de software"/></td><td width="25%"><img src="docs/img/pj_pt_card_2.svg" alt="3 Sistemas"/></td><td width="25%"><img src="docs/img/pj_pt_card_3.svg" alt="410 Testes automatizados"/></td><td width="25%"><img src="docs/img/pj_pt_card_4.svg" alt="3 Linguagens principais"/></td></tr>
+<tr><td width="25%"><img src="docs/img/pj_pt_card_5.svg" alt="3 Artigos publicados"/></td></tr>
+</table>
+
+<details>
+<summary><b>📋 Ver todos os números com explicação</b></summary>
 
 | Indicador | Valor | Contexto |
 |---|---|---|
@@ -58,28 +73,19 @@
 | Linguagens principais | **3** | Python, JavaScript (Node.js) e SQL |
 | Artigos publicados | **3** | IA, IoT e ética, no blog Crescendo Juntos (FESA) |
 
+</details>
+
+<img width="100%" src="docs/img/pj_pt_sec_2.svg" alt=""/>
+
 ## 🧭 Visão geral
 
 Cada etapa do ciclo de dados aparece em pelo menos um dos projetos:
 
-```mermaid
-flowchart LR
-    A["Coleta<br/>WhatsApp · MQTT · planilhas"] --> B["Integração<br/>webhooks · Kafka · APIs"]
-    B --> C["Armazenamento<br/>SQLite · MongoDB · PostgreSQL · Parquet"]
-    C --> D["Processamento<br/>ETL · Airflow · Spark · DuckDB"]
-    D --> E["Inteligência<br/>Random Forest · NLP · LLM"]
-    E --> F["Entrega<br/>apps desktop · API · dashboards"]
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_1.svg" alt="Diagrama 1"/>
+</p>
 
-    A -.- P1(["Conserta Fácil · Smart City"])
-    B -.- P2(["Data Analytics"])
-    E -.- P3(["SmartPredict · Classificação de Aços · Leitor de Certificados"])
-    F -.- P4(["Gestão de Calibração · Profits"])
-
-    classDef etapa fill:#E0F2FE,stroke:#0284C7,color:#0C4A6E
-    classDef projeto fill:#F1F5F9,stroke:#64748B,color:#1E293B
-    class A,B,C,D,E,F etapa
-    class P1,P2,P3,P4 projeto
-```
+<img width="100%" src="docs/img/pj_pt_sec_3.svg" alt=""/>
 
 ## 🚀 Projetos
 
@@ -303,6 +309,8 @@ flowchart LR
 </table>
 </details>
 
+<img width="100%" src="docs/img/pj_pt_sec_4.svg" alt=""/>
+
 ## 🧰 Tecnologias e ferramentas
 
 Somente tecnologias aplicadas em pelo menos um dos projetos acima.
@@ -406,45 +414,15 @@ definidas manualmente.
 
 </details>
 
+<img width="100%" src="docs/img/pj_pt_sec_5.svg" alt=""/>
+
 ## 🧠 Competências
 
-```mermaid
-mindmap
-  root((Competências))
-    Engenharia de Dados
-      Pipelines ETL
-      Kafka e Airflow
-      Spark e DuckDB
-      Parquet
-    Ciência de Dados e ML
-      Análise exploratória
-      Random Forest
-      NLP e sentimentos
-      SHAP
-    IA aplicada
-      LLM com saída estruturada
-      Chatbot no WhatsApp
-      Fallback sem IA
-      OCR e extração de documentos
-    Integrações
-      Webhooks
-      APIs REST e FastAPI
-      HMAC SHA-256
-      MQTT
-    Desenvolvimento
-      Aplicações desktop PySide6
-      Node.js
-      Aplicações web
-    Qualidade de software
-      Testes com pytest
-      Validação com Pydantic
-      Empacotamento para Windows
-    Indústria
-      Gestão de calibração
-      Incerteza de medição
-      Normas ABNT
-      Manutenção preditiva
-```
+<p align="center">
+  <img src="docs/img/mm_README_pt-BR_2.svg" alt="Diagrama 2"/>
+</p>
+
+<img width="100%" src="docs/img/pj_pt_sec_6.svg" alt=""/>
 
 ## 📈 Estatísticas
 
@@ -461,4 +439,8 @@ mindmap
 
 <p align="center">
   🌐 <a href="https://github.com/jcesarmph-ui">Read this page in English</a>
+</p>
+
+<p align="center">
+  <img width="100%" src="docs/img/pj_rodape.svg" alt=""/>
 </p>

@@ -8,7 +8,12 @@
 
 ---
 
-# Control and Automation Engineering | Data Science and Artificial Intelligence
+<img width="100%" src="docs/img/pj_en_hero.svg" alt="Control &amp; Automation Engineering"/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=820&lines=13+published+projects%3B3+systems+in+real+use+at+a+company%3B410+automated+tests+in+one+of+them%3BPython+%C2%B7+JavaScript+%C2%B7+SQL" alt=""/>
+</p>
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jcmp7/">
@@ -48,7 +53,17 @@
 
 ---
 
+<img width="100%" src="docs/img/pj_en_sec_1.svg" alt=""/>
+
 ## 📊 In numbers
+
+<table>
+<tr><td width="25%"><img src="docs/img/pj_en_card_1.svg" alt="13 Published software projects"/></td><td width="25%"><img src="docs/img/pj_en_card_2.svg" alt="3 Systems in use at the company"/></td><td width="25%"><img src="docs/img/pj_en_card_3.svg" alt="410 Automated tests"/></td><td width="25%"><img src="docs/img/pj_en_card_4.svg" alt="3 Main languages"/></td></tr>
+<tr><td width="25%"><img src="docs/img/pj_en_card_5.svg" alt="3 Published articles"/></td></tr>
+</table>
+
+<details>
+<summary><b>📋 See all numbers with explanations</b></summary>
 
 | Indicator | Value | Context |
 |---|---|---|
@@ -58,28 +73,19 @@
 | Main languages | **3** | Python, JavaScript (Node.js) and SQL |
 | Published articles | **3** | AI, IoT and ethics, on the Crescendo Juntos blog (FESA) |
 
+</details>
+
+<img width="100%" src="docs/img/pj_en_sec_2.svg" alt=""/>
+
 ## 🧭 Overview
 
 Each stage of the data lifecycle appears in at least one of the projects:
 
-```mermaid
-flowchart LR
-    A["Collection<br/>WhatsApp · MQTT · spreadsheets"] --> B["Integration<br/>webhooks · Kafka · APIs"]
-    B --> C["Storage<br/>SQLite · MongoDB · PostgreSQL · Parquet"]
-    C --> D["Processing<br/>ETL · Airflow · Spark · DuckDB"]
-    D --> E["Intelligence<br/>Random Forest · NLP · LLM"]
-    E --> F["Delivery<br/>desktop apps · API · dashboards"]
+<p align="center">
+  <img src="docs/img/mm_README_1.svg" alt="Diagram 1"/>
+</p>
 
-    A -.- P1(["EasyFix · Smart City"])
-    B -.- P2(["Data Analytics"])
-    E -.- P3(["SmartPredict · Steel Classification · Certificate Reader"])
-    F -.- P4(["Calibration Management · Profits"])
-
-    classDef etapa fill:#E0F2FE,stroke:#0284C7,color:#0C4A6E
-    classDef projeto fill:#F1F5F9,stroke:#64748B,color:#1E293B
-    class A,B,C,D,E,F etapa
-    class P1,P2,P3,P4 projeto
-```
+<img width="100%" src="docs/img/pj_en_sec_3.svg" alt=""/>
 
 ## 🚀 Projects
 
@@ -304,6 +310,8 @@ flowchart LR
 </table>
 </details>
 
+<img width="100%" src="docs/img/pj_en_sec_4.svg" alt=""/>
+
 ## 🧰 Technologies and tools
 
 Only technologies applied in at least one of the projects above.
@@ -407,45 +415,15 @@ defined manually.
 
 </details>
 
+<img width="100%" src="docs/img/pj_en_sec_5.svg" alt=""/>
+
 ## 🧠 Skills
 
-```mermaid
-mindmap
-  root((Skills))
-    Data Engineering
-      ETL pipelines
-      Kafka and Airflow
-      Spark and DuckDB
-      Parquet
-    Data Science and ML
-      Exploratory analysis
-      Random Forest
-      NLP and sentiment
-      SHAP
-    Applied AI
-      LLM with structured output
-      WhatsApp chatbot
-      Fallback without AI
-      OCR and document extraction
-    Integrations
-      Webhooks
-      REST APIs and FastAPI
-      HMAC SHA-256
-      MQTT
-    Development
-      PySide6 desktop apps
-      Node.js
-      Web applications
-    Software quality
-      Testing with pytest
-      Validation with Pydantic
-      Packaging for Windows
-    Industry
-      Calibration management
-      Measurement uncertainty
-      ABNT standards
-      Predictive maintenance
-```
+<p align="center">
+  <img src="docs/img/mm_README_2.svg" alt="Diagram 2"/>
+</p>
+
+<img width="100%" src="docs/img/pj_en_sec_6.svg" alt=""/>
 
 ## 📈 Statistics
 
@@ -462,4 +440,8 @@ mindmap
 
 <p align="center">
   🌐 <a href="https://github.com/jcesarmph-ui/jcesarmph-ui/blob/main/README.pt-BR.md">Ler esta página em português</a>
+</p>
+
+<p align="center">
+  <img width="100%" src="docs/img/pj_rodape.svg" alt=""/>
 </p>
